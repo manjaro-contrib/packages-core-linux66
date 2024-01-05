@@ -24,8 +24,6 @@ source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}.tar.gz
         0101-ZEN_Add_sysctl_and_CONFIG_to_disallow_unprivileged_CLONE_NEWUSER.patch
         0102-drivers-firmware-skip-simpledrm-if-nvidia-drm.modese.patch
         # MANJARO Patches
-        wifi-cfg80211-fix-cqm-for-non-range-use.patch
-        wifi-nl80211-fix-deadlock-in-nl80211_set_cqm_rssi-6.6.x.patch
         # Realtek patch
         0999-patch_realtek.patch
         # ROG ALLY Patches
@@ -64,8 +62,6 @@ sha256sums=('9a72c005a62f109f96ee00552502d16c4f06c248e6baba1629506627396ac0a7'
             'ac3734578529fbf9d285e7d9039e9c5108fc189f8a78a23446a99b68786e92b1'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
-            'da395b30e32d2f09e144e2b441dc5da6a483b9ce75d660f936a12a1a93646207'
-            '4e4477ca4d7a434a48ed84bb4f223e2ad5ea739ba929804f0e502c948c9ef343'
             '3aa9f1ca47bb078f3c9a52fe61897cf4fe989068cd7e66bfa6644fd605fa40d2'
             'b099ae83a3b561b8bff8b32b44b6f4835b99eb150c2314177aa0bc8ca96e2ead'
             '10b60663195a65ec3b0f50b49e4c0af952369ee5afe95e11a69ffccefc020eb2'
@@ -165,7 +161,7 @@ package_linux66() {
   echo "${_kernver}" |
     install -Dm644 /dev/stdin "${pkgdir}/usr/lib/modules/${_extramodules}/version"
 
-  # remove build and source links
+  # remove build link
   rm "${pkgdir}"/usr/lib/modules/${_kernver}/build
 
   # now we call depmod...
