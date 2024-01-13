@@ -9,7 +9,7 @@ _basever=${_basekernel//.}
 _kernelname=-MANJARO
 pkgbase=linux${_basever}
 pkgname=("$pkgbase" "$pkgbase-headers")
-pkgver=6.6.10
+pkgver=6.6.11
 pkgrel=1
 arch=('x86_64')
 url="https://www.kernel.org/"
@@ -58,7 +58,7 @@ else
 fi
 
 sha256sums=('9a72c005a62f109f96ee00552502d16c4f06c248e6baba1629506627396ac0a7'
-            'bf7391fe83848d324409838751de7649049454034fe1164cb608b59e951f631a'
+            '2283b5c40057ba48e3e24390ef71931a9713ec783d37e13de5c9f47a6a47d5df'
             '4cf86697f797dd5d7923f4801364cbcee5dfe1509e8f6ffe4cc51fe8da4a7fd3'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
