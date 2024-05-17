@@ -51,8 +51,6 @@ source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}.tar.gz
         0001-HID.patch
         # OrangePi Neo patches
         0001-OrangePi-Neo-panel-orientation-quirk.patch
-        # https://lore.kernel.org/stable/38928145-8765-4213-b2a7-b81ff3cebb16@leemhuis.info/T/#t
-        https://gitlab.freedesktop.org/drm/amd/uploads/5c1819cbc498fb75de7d4be7159cd5ca/0001-drm-amdgpu-fix-off-by-one-in-amdgpu_res_cpu_visible.patch
 )
 
 if [[ -z "$_rc" ]]; then
@@ -85,8 +83,7 @@ sha256sums=('9a72c005a62f109f96ee00552502d16c4f06c248e6baba1629506627396ac0a7'
             'c3b901db58288b5cc5d8a947ac8ffec339870b00aba493d68a39f65c4ff3d869'
             '5792a59a0c726a205ae1c1728700ea3e6385231cadc2cfdd2db08295b100638c'
             '7c948773d758418d8a436067265d678c444827562c46b9fced2ff31ced108481'
-            'aa2ff6edca0177b864868fdc2752d3a0eaaf5b801bd17e5c59dfd78999226d83'
-            '40e7de7b6a3c70880d5ea856407ecc22a8125052fca9761163b9f4a02a7be095')
+            'aa2ff6edca0177b864868fdc2752d3a0eaaf5b801bd17e5c59dfd78999226d83')
 
 prepare() {
   cd "$_srcdir"
