@@ -9,8 +9,8 @@ _basever=${_basekernel//.}
 _kernelname=-MANJARO
 pkgbase=linux${_basever}
 pkgname=("$pkgbase" "$pkgbase-headers")
-pkgver=6.6.31
-pkgrel=2
+pkgver=6.6.32
+pkgrel=1
 arch=('x86_64')
 url="https://www.kernel.org/"
 license=('GPL2')
@@ -24,6 +24,7 @@ source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}.tar.gz
         0101-ZEN_Add_sysctl_and_CONFIG_to_disallow_unprivileged_CLONE_NEWUSER.patch
         0102-drivers-firmware-skip-simpledrm-if-nvidia-drm.modese.patch
         # MANJARO Patches
+        0001-amd-fix-shutdown-reboot.patch::https://lore.kernel.org/amd-gfx/20240526125908.2742-1-mario.limonciello@amd.com/raw
         # Realtek patch
         0999-patch_realtek.patch
         # ROG ALLY Patches
@@ -60,10 +61,11 @@ else
 fi
 
 sha256sums=('9a72c005a62f109f96ee00552502d16c4f06c248e6baba1629506627396ac0a7'
-            '7a9258549d475e8ac0811c0372e05598a024976bd9d30e07a316184b514f7221'
+            'a8e2ed9d5437d4c4abeb2d2c4d3aea7f4ab3c0741bf3c95fd587ed5f30815f94'
             'afd4fa0ffb102d910256afd5b24a73749926a17b6e07893d63dc4614edb73520'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
+            '0c02dda000e0ec3b4f3dd65b00adf365931b04ad5ed9fe590ff7a3f77dfa992c'
             'a99b684fe5bc7fdacc6f5b1f2b6593672fc5d1e676c4de03ec29723747fc574b'
             'b099ae83a3b561b8bff8b32b44b6f4835b99eb150c2314177aa0bc8ca96e2ead'
             '10b60663195a65ec3b0f50b49e4c0af952369ee5afe95e11a69ffccefc020eb2'
