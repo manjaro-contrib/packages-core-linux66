@@ -24,7 +24,6 @@ source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}.tar.gz
         0101-ZEN_Add_sysctl_and_CONFIG_to_disallow_unprivileged_CLONE_NEWUSER.patch
         0102-drivers-firmware-skip-simpledrm-if-nvidia-drm.modese.patch
         # MANJARO Patches
-        0001-amd-fix-shutdown-reboot.patch::https://lore.kernel.org/amd-gfx/20240526125908.2742-1-mario.limonciello@amd.com/raw
         # Realtek patch
         0999-patch_realtek.patch
         # ROG ALLY Patches
@@ -65,7 +64,6 @@ sha256sums=('9a72c005a62f109f96ee00552502d16c4f06c248e6baba1629506627396ac0a7'
             '81228db6a7d6d7bd7726e41e716ca7f2d2f003ac261228edab538a1f4d3129e3'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
-            '0c02dda000e0ec3b4f3dd65b00adf365931b04ad5ed9fe590ff7a3f77dfa992c'
             'a99b684fe5bc7fdacc6f5b1f2b6593672fc5d1e676c4de03ec29723747fc574b'
             'b099ae83a3b561b8bff8b32b44b6f4835b99eb150c2314177aa0bc8ca96e2ead'
             '10b60663195a65ec3b0f50b49e4c0af952369ee5afe95e11a69ffccefc020eb2'
