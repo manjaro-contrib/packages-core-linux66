@@ -27,7 +27,6 @@ source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}.tar.gz
         # Realtek patch
         0999-patch_realtek.patch
         # ROG ALLY Patches
-        v14.7-0001-HID-asus-fix-more-n-key-report-descriptors-if-.patch
         v14.7-0002-HID-asus-make-asus_kbd_init-generic-remove-rog.patch
         v14.7-0003-HID-asus-add-ROG-Ally-N-Key-ID-and-keycodes.patch
         v14.7-0004-HID-asus-add-ROG-Ally-xpad-settings.patch
@@ -65,7 +64,6 @@ sha256sums=('9a72c005a62f109f96ee00552502d16c4f06c248e6baba1629506627396ac0a7'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
             'a99b684fe5bc7fdacc6f5b1f2b6593672fc5d1e676c4de03ec29723747fc574b'
-            'b099ae83a3b561b8bff8b32b44b6f4835b99eb150c2314177aa0bc8ca96e2ead'
             '10b60663195a65ec3b0f50b49e4c0af952369ee5afe95e11a69ffccefc020eb2'
             '3c8b877dfaf85acf45b54c85a44fa269aa1512ea3781fe551cf6d4e2d69c992d'
             '73aa4be8c1abcf1b24c9a5c5072e68da3da82df807f3ff49660a100d7634da1d'
