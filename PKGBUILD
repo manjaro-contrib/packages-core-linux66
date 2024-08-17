@@ -158,7 +158,7 @@ package_linux66() {
   rm "${pkgdir}"/usr/lib/modules/${_kernver}/build
 
   # now we call depmod...
-  depmod -b "${pkgdir}/usr" -F System.map "${_kernver}"
+  depmod -b "${pkgdir}" -F System.map "${_kernver}"
 }
 
 package_linux66-headers() {
