@@ -16,8 +16,8 @@ url="https://www.kernel.org/"
 license=('GPL2')
 makedepends=(bc docbook-xsl libelf pahole python-sphinx git inetutils kmod xmlto cpio perl tar xz)
 options=('!strip')
-source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}.tar.gz
-        https://www.kernel.org/pub/linux/kernel/v6.x/patch-${pkgver}.xz
+source=("https://www.kernel.org/pub/linux/kernel/v6.x/linux-${_basekernel}.tar.xz"
+        "https://www.kernel.org/pub/linux/kernel/v6.x/patch-${pkgver}.xz"
         config
         # Upstream Patches
         # ARCH Patches
@@ -58,7 +58,7 @@ else
   _srcdir="linux-${_basekernel}-${_rc}"
 fi
 
-sha256sums=('9a72c005a62f109f96ee00552502d16c4f06c248e6baba1629506627396ac0a7'
+sha256sums=('d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0'
             'b2b675b2fdca0c4d00b3575dc2c443fc9f74ec88b5d8ad7fae3e1dd4c3a78727'
             'c14bfb0e26886768de9ce094b0298954c5b4181956ddb560b5a0e3732165271f'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
