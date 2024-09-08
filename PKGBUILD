@@ -9,7 +9,7 @@ _basever=${_basekernel//.}
 _kernelname=-MANJARO
 pkgbase=linux${_basever}
 pkgname=("$pkgbase" "$pkgbase-headers")
-pkgver=6.6.49
+pkgver=6.6.50
 pkgrel=1
 arch=('x86_64')
 url="https://www.kernel.org/"
@@ -48,8 +48,6 @@ source=("https://www.kernel.org/pub/linux/kernel/v6.x/linux-${_basekernel}.tar.x
         0005-iio-imu-ASUS-ROG-ALLY-force-INT1-IRQ.patch
         # Steamdeck HID patches
         0001-HID.patch
-        # OrangePi Neo patches
-        0001-OrangePi-Neo-panel-orientation-quirk.patch
 )
 
 if [[ -z "$_rc" ]]; then
@@ -59,7 +57,7 @@ else
 fi
 
 sha256sums=('d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0'
-            '919f19f4bed8292dea9b5a9eeedee458524efd67519f36af7d8322ca666f216d'
+            '9339376075d1ad688797d90bffa80d473db43c6804627874b71b032b8d92e270'
             '0cc828de765eb2fcc8c1a5d6873de252212faf3cd1ec89e840b955962c398899'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
@@ -80,8 +78,7 @@ sha256sums=('d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0'
             'fccdf24b25620dd8271bb3b52ddc53f8882dec26518258dc47e1469fed33e516'
             'c3b901db58288b5cc5d8a947ac8ffec339870b00aba493d68a39f65c4ff3d869'
             '5792a59a0c726a205ae1c1728700ea3e6385231cadc2cfdd2db08295b100638c'
-            '7c948773d758418d8a436067265d678c444827562c46b9fced2ff31ced108481'
-            'aa2ff6edca0177b864868fdc2752d3a0eaaf5b801bd17e5c59dfd78999226d83')
+            '7c948773d758418d8a436067265d678c444827562c46b9fced2ff31ced108481')
 
 prepare() {
   cd "$_srcdir"
