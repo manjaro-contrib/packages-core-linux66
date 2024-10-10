@@ -9,8 +9,8 @@ _basever=${_basekernel//.}
 _kernelname=-MANJARO
 pkgbase=linux${_basever}
 pkgname=("$pkgbase" "$pkgbase-headers")
-pkgver=6.6.54
-pkgrel=2
+pkgver=6.6.55
+pkgrel=1
 arch=('x86_64')
 url="https://www.kernel.org/"
 license=('GPL2')
@@ -20,8 +20,6 @@ source=("https://www.kernel.org/pub/linux/kernel/v6.x/linux-${_basekernel}.tar.x
         "https://www.kernel.org/pub/linux/kernel/v6.x/patch-${pkgver}.xz"
         config
         # Upstream Patches
-        # https://lore.kernel.org/stable/d75e0922-ec80-4ef1-880a-fba98a67ffe5@amd.com/T/#u
-        https://github.com/torvalds/linux/commit/87d749a6aab7.patch
         # ARCH Patches
         0101-ZEN_Add_sysctl_and_CONFIG_to_disallow_unprivileged_CLONE_NEWUSER.patch
         0102-drivers-firmware-skip-simpledrm-if-nvidia-drm.modese.patch
@@ -59,9 +57,8 @@ else
 fi
 
 sha256sums=('d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0'
-            'de1844e09e3a87df3901f69c64ef18b19935a1d2bd46d6e45133c7ac6e22e6ad'
+            '056558161330ace6c89b5e0de0ce20b9d33b57bc8b9fbf15fd7d7f5aa4c2125c'
             '898803c5149119395a336ccc9ee401875aadbbbac2eb997944608e6183f1180d'
-            '9a8e706111b610ee3a3ea893db77c48840af1be6375cdf75329d462df7d4b84f'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
             'b88d42565ce771cb6c8f98b7c05aada6b8024578a1985e5772dc5a2d07facee0'
