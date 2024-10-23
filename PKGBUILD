@@ -9,7 +9,7 @@ _basever=${_basekernel//.}
 _kernelname=-MANJARO
 pkgbase=linux${_basever}
 pkgname=("$pkgbase" "$pkgbase-headers")
-pkgver=6.6.57
+pkgver=6.6.58
 pkgrel=1
 arch=('x86_64')
 url="https://www.kernel.org/"
@@ -24,6 +24,7 @@ source=("https://www.kernel.org/pub/linux/kernel/v6.x/linux-${_basekernel}.tar.x
         0101-ZEN_Add_sysctl_and_CONFIG_to_disallow_unprivileged_CLONE_NEWUSER.patch
         0102-drivers-firmware-skip-simpledrm-if-nvidia-drm.modese.patch
         # MANJARO Patches
+        https://github.com/archlinux/linux/commit/9574cc73b97506c3ef30ed9c2534654e4706ad6e.patch
         # Realtek patch
         0999-patch_realtek.patch
         # ROG ALLY Patches
@@ -56,10 +57,11 @@ else
 fi
 
 sha256sums=('d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0'
-            'eb5caa3b7140c9810a86780f9d0a4f29cce2b7c33d786c39c6b6df51db0e761e'
+            '8835af8a866c33c24dc8ac39b35c8ea9b4699e52efc171320bab177d72d1771f'
             '4ed912f46841436a1a57cc14badb9eee192981c530884c9385e3ae188f5f23ae'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
+            '98491367eb96af6bf2ef73ca6ef914b10410f42bff53d3cf038c58106bc5b45b'
             'b88d42565ce771cb6c8f98b7c05aada6b8024578a1985e5772dc5a2d07facee0'
             '10b60663195a65ec3b0f50b49e4c0af952369ee5afe95e11a69ffccefc020eb2'
             '73aa4be8c1abcf1b24c9a5c5072e68da3da82df807f3ff49660a100d7634da1d'
