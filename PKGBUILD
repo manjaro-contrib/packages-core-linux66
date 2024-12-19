@@ -24,8 +24,6 @@ source=("https://www.kernel.org/pub/linux/kernel/v6.x/linux-${_basekernel}.tar.x
         0101-ZEN_Add_sysctl_and_CONFIG_to_disallow_unprivileged_CLONE_NEWUSER.patch
         0102-drivers-firmware-skip-simpledrm-if-nvidia-drm.modese.patch
         # MANJARO Patches
-        # https://gitlab.freedesktop.org/drm/amd/-/issues/3831
-        0001-amdgpu-uvd-get-ring-reference-from-rq-scheduler.patch::https://github.com/torvalds/linux/commit/47f402a3e08113e0f5d8e1e6fcc197667a16022f.patch
         # Realtek patch
         0999-patch_realtek.patch
         # ROG ALLY Patches
@@ -59,10 +57,9 @@ fi
 
 sha256sums=('d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0'
             'd24d32300f6aeb214ba7ded1c9187d2295a0f84513288658710aae1a47e7d2e3'
-            '18eae8383b35f58e89484bdaee03bba68337c2ed5672829c69189e7d5a8e06e3'
+            '83cd8ab42e5f870b5beb1195f007b6b8d80a72ac43d1ffdff88aaebcbd60dab5'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
-            '861fe92258827ccd1501dcf969e168408e97cfc64ee16f3abd0ba504ade353b3'
             'b88d42565ce771cb6c8f98b7c05aada6b8024578a1985e5772dc5a2d07facee0'
             '10b60663195a65ec3b0f50b49e4c0af952369ee5afe95e11a69ffccefc020eb2'
             '73aa4be8c1abcf1b24c9a5c5072e68da3da82df807f3ff49660a100d7634da1d'
