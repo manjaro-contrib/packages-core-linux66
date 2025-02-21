@@ -45,8 +45,6 @@ source=("https://www.kernel.org/pub/linux/kernel/v6.x/linux-${_basekernel}.tar.x
         0003-iio-imu_Add_ROG_ALLY_bmi323-support.patch
         0004-iio-imu-Load_ROG_ALLY_mount_matrix.patch
         0005-iio-imu-ASUS-ROG-ALLY-force-INT1-IRQ.patch
-        # Steamdeck HID patches
-        0001-HID.patch
 )
 
 if [[ -z "$_rc" ]]; then
@@ -75,8 +73,7 @@ sha256sums=('d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0'
             '514fd03c17245ed0aaee63e8830c9b02b00efa0307f7e0989065edec6ae185f0'
             'fccdf24b25620dd8271bb3b52ddc53f8882dec26518258dc47e1469fed33e516'
             'c3b901db58288b5cc5d8a947ac8ffec339870b00aba493d68a39f65c4ff3d869'
-            '5792a59a0c726a205ae1c1728700ea3e6385231cadc2cfdd2db08295b100638c'
-            '7c948773d758418d8a436067265d678c444827562c46b9fced2ff31ced108481')
+            '5792a59a0c726a205ae1c1728700ea3e6385231cadc2cfdd2db08295b100638c')
 
 prepare() {
   cd "$_srcdir"
