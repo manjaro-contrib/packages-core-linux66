@@ -10,7 +10,7 @@ _kernelname=-MANJARO
 pkgbase=linux${_basever}
 pkgname=("$pkgbase" "$pkgbase-headers")
 pkgver=6.6.85
-pkgrel=1
+pkgrel=2
 arch=('x86_64')
 url="https://www.kernel.org/"
 license=('GPL2')
@@ -26,25 +26,6 @@ source=("https://www.kernel.org/pub/linux/kernel/v6.x/linux-${_basekernel}.tar.x
         # MANJARO Patches
         # Realtek patch
         0999-patch_realtek.patch
-        # ROG ALLY Patches
-        v14.7-0002-HID-asus-make-asus_kbd_init-generic-remove-rog.patch
-        v14.7-0004-HID-asus-add-ROG-Ally-xpad-settings.patch
-        0006-platform-x86-asus-wmi-disable-USB0-hub-on-ROG-Ally-b.patch
-        0007-mt7921e_Perform_FLR_to_recovery_the_device.patch
-        # AMD GPU reset patches
-        0301-drm-Add_GPU_reset_sysfs_event.patch
-        0302-drm-amdgpu-add_work_function_for_GPU_reset_event.patch
-        0303-drm-amdgpu-schedule_GPU_reset_event_work_function.patch
-        # No overrides ROG ally <= 323 BIOS
-        0001-ALSA-hda-cs35l41-Support-ASUS-2023-laptops-with-miss.patch
-        0001-ALSA-hda-cs35l41-Improve-support-for-ASUS-ROG-Ally.patch
-        # Additional ALLY patches
-        ROG-ALLY-NCT6775-PLATFORM.patch
-        0001-iio-imu_Add_driver_for_BMI323_IMU.patch
-        0002-iio-imu-bmi323-Make-the-local-structures-static.patch
-        0003-iio-imu_Add_ROG_ALLY_bmi323-support.patch
-        0004-iio-imu-Load_ROG_ALLY_mount_matrix.patch
-        0005-iio-imu-ASUS-ROG-ALLY-force-INT1-IRQ.patch
 )
 
 if [[ -z "$_rc" ]]; then
@@ -58,22 +39,7 @@ sha256sums=('d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0'
             '30da55d938d1b8a9a4c7fd9cdb48d2f7c210cb6b802aa0b769ad86d6bdc50b22'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
-            'b88d42565ce771cb6c8f98b7c05aada6b8024578a1985e5772dc5a2d07facee0'
-            '10b60663195a65ec3b0f50b49e4c0af952369ee5afe95e11a69ffccefc020eb2'
-            '73aa4be8c1abcf1b24c9a5c5072e68da3da82df807f3ff49660a100d7634da1d'
-            '836e88044263f7bc474ca466b3d0d98c39e265db94925c300d0b138492946a13'
-            'd673d034fbcd80426fd8d9c6af56537c5fe5b55fe49d74e313474d7fc285ecc1'
-            '1f62542a889a6c2eafd43acd0699f54720ed891eeda66a4a9261d75b92f28b7f'
-            '6bc2c1b9a485c852b45e4064e8b9b559b9b26113fdc80bf9653af44c0886fde2'
-            '559f01074cda3c161996617f1b7bc6cbbce0efc50e2cf9e843d60922ff2e8063'
-            '79970a4729572cb25fd4644d66f38ecd5b3e1610a42ea4bbe436b501f3469fa2'
-            '430a7f971d78d0873708e0ad38fba602ceafefd4da8ebbf9d9c591bc4799acb5'
-            'cfcd5c177423df8b7b98b0500fe7ab0757f895ed945c33e205963f0069c7a3be'
-            '708a9899f80db35fb0f06e0144c361eac9a9b2d154cf2fa388a0b4810847e24c'
-            '514fd03c17245ed0aaee63e8830c9b02b00efa0307f7e0989065edec6ae185f0'
-            'fccdf24b25620dd8271bb3b52ddc53f8882dec26518258dc47e1469fed33e516'
-            'c3b901db58288b5cc5d8a947ac8ffec339870b00aba493d68a39f65c4ff3d869'
-            '5792a59a0c726a205ae1c1728700ea3e6385231cadc2cfdd2db08295b100638c')
+            'b88d42565ce771cb6c8f98b7c05aada6b8024578a1985e5772dc5a2d07facee0')
 
 prepare() {
   cd "$_srcdir"
