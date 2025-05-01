@@ -20,6 +20,8 @@ source=("https://www.kernel.org/pub/linux/kernel/v6.x/linux-${_basekernel}.tar.x
         "https://www.kernel.org/pub/linux/kernel/v6.x/patch-${pkgver}.xz"
         config
         # Upstream Patches
+        # https://lore.kernel.org/all/fb4cce81-1e36-4887-a1e0-0cfd1a26693e@googlemail.com/
+        'linux-6.6.87-std-gnu11.patch'
         # ARCH Patches
         0101-ZEN_Add_sysctl_and_CONFIG_to_disallow_unprivileged_CLONE_NEWUSER.patch
         0102-drivers-firmware-skip-simpledrm-if-nvidia-drm.modese.patch
@@ -37,6 +39,7 @@ fi
 sha256sums=('d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0'
             'c4a662f4ffdcad1bcddde5b9116de34cf71fdbd074c7bfe3d9ec971ba3dc479e'
             'a38213c08ac7c611a7f05534b64946eb9197be4a6f0074640d2042aa2eb70208'
+            'dd214ad055a54eeb67eba448267e9515637a50666fe6084514757ad8dc34bcc9'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
             'b88d42565ce771cb6c8f98b7c05aada6b8024578a1985e5772dc5a2d07facee0')
@@ -81,11 +84,6 @@ prepare() {
 
 build() {
   cd "$_srcdir"
-
-  # try to fix GCC15
-  # https://lore.kernel.org/stable/e7198e45-f7bf-4864-aed7-dd4ecfd13112@manjaro.org/T/#u
-  # https://lore.kernel.org/all/fb4cce81-1e36-4887-a1e0-0cfd1a26693e@googlemail.com/
-  export CFLAGS="${CFLAGS} -std=gnu11"
 
   msg "build"
   make ${MAKEFLAGS} LOCALVERSION= bzImage modules
