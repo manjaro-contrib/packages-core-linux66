@@ -20,7 +20,6 @@ source=("https://www.kernel.org/pub/linux/kernel/v6.x/linux-${_basekernel}.tar.x
         "https://www.kernel.org/pub/linux/kernel/v6.x/patch-${pkgver}.xz"
         config
         # Upstream Patches
-        '0000-libbpf-Fix-Wdiscarded-qualifiers-under-C23.patch'
         # ARCH Patches
         0101-ZEN_Add_sysctl_and_CONFIG_to_disallow_unprivileged_CLONE_NEWUSER.patch
         0102-drivers-firmware-skip-simpledrm-if-nvidia-drm.modese.patch
@@ -38,7 +37,6 @@ fi
 sha256sums=('d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0'
             '77d2eba4445f1cab92ecf9aefc448d5dcad2e6cdf6b0c31b14d2248f280b8917'
             '8e460287863be7104e0ea5c8c0f74fe028c00a6b586bd133cfacc3bc2befeca7'
-            'e79c8f35a84051b37cc4900f545963d601335758884107e0bec71fead249396b'
             '05f04019d4a2ee072238c32860fa80d673687d84d78ef436ae9332b6fb788467'
             'e1d17690dd21e8d5482b63ca66bfe6b478d39e8e8b59eedd53adb0a55ebc308d'
             'b88d42565ce771cb6c8f98b7c05aada6b8024578a1985e5772dc5a2d07facee0')
